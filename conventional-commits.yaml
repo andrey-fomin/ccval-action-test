@@ -1,0 +1,10 @@
+preset: strict
+
+type:
+  values:
+    - feat
+    - fix
+    - docs
+    - refactor
+    - test
+    - chore
